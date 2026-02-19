@@ -1,0 +1,152 @@
+[
+  {
+    "ContainingType": "Laboratorio2AdminAviones.SI.Controllers.ServicioAvionesController",
+    "Method": "Activar",
+    "RelativePath": "api/ServicioAviones/Activar",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Laboratorio2AdminAviones.SI.Controllers.ServicioAvionesController",
+    "Method": "Agregar",
+    "RelativePath": "api/ServicioAviones/Agregar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "avion",
+        "Type": "Laboratorio2AdminAviones.Model.Avion",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Laboratorio2AdminAviones.SI.Controllers.ServicioAvionesController",
+    "Method": "DesActivar",
+    "RelativePath": "api/ServicioAviones/DesActivar",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Laboratorio2AdminAviones.SI.Controllers.ServicioAvionesController",
+    "Method": "Editar",
+    "RelativePath": "api/ServicioAviones/Editar",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "avion",
+        "Type": "Laboratorio2AdminAviones.Model.Avion",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Laboratorio2AdminAviones.SI.Controllers.ServicioAvionesController",
+    "Method": "Obtener",
+    "RelativePath": "api/ServicioAviones/Obtener",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[Laboratorio2AdminAviones.Model.Avion, Laboratorio2AdminAviones.Model, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Laboratorio2AdminAviones.SI.Controllers.ServicioAvionesController",
+    "Method": "ObtenerActivos",
+    "RelativePath": "api/ServicioAviones/ObtenerActivos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[Laboratorio2AdminAviones.Model.Avion, Laboratorio2AdminAviones.Model, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Laboratorio2AdminAviones.SI.Controllers.ServicioAvionesController",
+    "Method": "ObtenerInactivos",
+    "RelativePath": "api/ServicioAviones/ObtenerInactivos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[Laboratorio2AdminAviones.Model.Avion, Laboratorio2AdminAviones.Model, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Laboratorio2AdminAviones.SI.Controllers.ServicioAvionesController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/ServicioAviones/ObtenerPorId",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Laboratorio2AdminAviones.Model.Avion",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

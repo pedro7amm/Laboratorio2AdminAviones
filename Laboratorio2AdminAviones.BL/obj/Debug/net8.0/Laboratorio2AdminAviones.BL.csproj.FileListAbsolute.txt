@@ -1,0 +1,15 @@
+C:\Users\CS\Desktop\UIA\CUATRI VIII\Topicos avanzados de programacion\lab2\Laboratorio2AdminAviones\Laboratorio2AdminAviones.BL\bin\Debug\net8.0\Laboratorio2AdminAviones.BL.deps.json
+C:\Users\CS\Desktop\UIA\CUATRI VIII\Topicos avanzados de programacion\lab2\Laboratorio2AdminAviones\Laboratorio2AdminAviones.BL\bin\Debug\net8.0\Laboratorio2AdminAviones.BL.dll
+C:\Users\CS\Desktop\UIA\CUATRI VIII\Topicos avanzados de programacion\lab2\Laboratorio2AdminAviones\Laboratorio2AdminAviones.BL\bin\Debug\net8.0\Laboratorio2AdminAviones.BL.pdb
+C:\Users\CS\Desktop\UIA\CUATRI VIII\Topicos avanzados de programacion\lab2\Laboratorio2AdminAviones\Laboratorio2AdminAviones.BL\bin\Debug\net8.0\Laboratorio2AdminAviones.Model.dll
+C:\Users\CS\Desktop\UIA\CUATRI VIII\Topicos avanzados de programacion\lab2\Laboratorio2AdminAviones\Laboratorio2AdminAviones.BL\bin\Debug\net8.0\Laboratorio2AdminAviones.Model.pdb
+C:\Users\CS\Desktop\UIA\CUATRI VIII\Topicos avanzados de programacion\lab2\Laboratorio2AdminAviones\Laboratorio2AdminAviones.BL\obj\Debug\net8.0\Laboratorio2AdminAviones.BL.csproj.AssemblyReference.cache
+C:\Users\CS\Desktop\UIA\CUATRI VIII\Topicos avanzados de programacion\lab2\Laboratorio2AdminAviones\Laboratorio2AdminAviones.BL\obj\Debug\net8.0\Laboratorio2AdminAviones.BL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CS\Desktop\UIA\CUATRI VIII\Topicos avanzados de programacion\lab2\Laboratorio2AdminAviones\Laboratorio2AdminAviones.BL\obj\Debug\net8.0\Laboratorio2AdminAviones.BL.AssemblyInfoInputs.cache
+C:\Users\CS\Desktop\UIA\CUATRI VIII\Topicos avanzados de programacion\lab2\Laboratorio2AdminAviones\Laboratorio2AdminAviones.BL\obj\Debug\net8.0\Laboratorio2AdminAviones.BL.AssemblyInfo.cs
+C:\Users\CS\Desktop\UIA\CUATRI VIII\Topicos avanzados de programacion\lab2\Laboratorio2AdminAviones\Laboratorio2AdminAviones.BL\obj\Debug\net8.0\Laboratorio2AdminAviones.BL.csproj.CoreCompileInputs.cache
+C:\Users\CS\Desktop\UIA\CUATRI VIII\Topicos avanzados de programacion\lab2\Laboratorio2AdminAviones\Laboratorio2AdminAviones.BL\obj\Debug\net8.0\Laborato.C093A86E.Up2Date
+C:\Users\CS\Desktop\UIA\CUATRI VIII\Topicos avanzados de programacion\lab2\Laboratorio2AdminAviones\Laboratorio2AdminAviones.BL\obj\Debug\net8.0\Laboratorio2AdminAviones.BL.dll
+C:\Users\CS\Desktop\UIA\CUATRI VIII\Topicos avanzados de programacion\lab2\Laboratorio2AdminAviones\Laboratorio2AdminAviones.BL\obj\Debug\net8.0\refint\Laboratorio2AdminAviones.BL.dll
+C:\Users\CS\Desktop\UIA\CUATRI VIII\Topicos avanzados de programacion\lab2\Laboratorio2AdminAviones\Laboratorio2AdminAviones.BL\obj\Debug\net8.0\Laboratorio2AdminAviones.BL.pdb
+C:\Users\CS\Desktop\UIA\CUATRI VIII\Topicos avanzados de programacion\lab2\Laboratorio2AdminAviones\Laboratorio2AdminAviones.BL\obj\Debug\net8.0\ref\Laboratorio2AdminAviones.BL.dll

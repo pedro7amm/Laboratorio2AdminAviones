@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Laboratorio2AdminAviones.BL/1.0.0": {
+        "dependencies": {
+          "Laboratorio2AdminAviones.Model": "1.0.0"
+        },
+        "runtime": {
+          "Laboratorio2AdminAviones.BL.dll": {}
+        }
+      },
+      "Laboratorio2AdminAviones.Model/1.0.0": {
+        "runtime": {
+          "Laboratorio2AdminAviones.Model.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Laboratorio2AdminAviones.BL/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Laboratorio2AdminAviones.Model/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

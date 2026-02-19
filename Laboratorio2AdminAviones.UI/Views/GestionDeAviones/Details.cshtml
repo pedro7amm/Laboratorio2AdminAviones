@@ -1,0 +1,52 @@
+﻿@model Laboratorio2AdminAviones.Model.Avion
+@using Laboratorio2AdminAviones.Model
+
+@{
+    ViewData["Title"] = "Detalle del Avión";
+}
+
+<div class="card shadow">
+    <div class="card-header bg-primary text-white">
+        <h4>Detalle del Avión</h4>
+    </div>
+
+    <div class="card-body">
+        <p><strong>Nombre:</strong> @Model.Nombre</p>
+        <p><strong>Modelo:</strong> @Model.Modelo</p>
+
+        <p>
+            <strong>Estado:</strong>
+            @if (Model.Estado == Estado.Activo)
+            {
+                <span class="badge bg-success">Activo</span>
+            }
+            else
+            {
+                <span class="badge bg-danger">Inactivo</span>
+            }
+        </p>
+    </div>
+
+    <div class="card-footer d-flex gap-2">
+        <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">
+            Editar
+        </a>
+
+        @if (Model.Estado == Estado.Activo)
+        {
+            <a asp-action="Desactivar" asp-route-id="@Model.Id" class="btn btn-danger">
+                Desactivar
+            </a>
+        }
+        else
+        {
+            <a asp-action="Activar" asp-route-id="@Model.Id" class="btn btn-success">
+                Activar
+            </a>
+        }
+
+        <a asp-action="Index" class="btn btn-secondary ms-auto">
+            Volver
+        </a>
+    </div>
+</div>

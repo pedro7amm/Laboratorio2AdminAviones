@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Laboratorio2AdminAviones.BL/Laboratorio2AdminAviones.BL.csproj" />
+  <Project Path="Laboratorio2AdminAviones.DA/Laboratorio2AdminAviones.DA.csproj" />
+  <Project Path="Laboratorio2AdminAviones.Model/Laboratorio2AdminAviones.Model.csproj" />
+  <Project Path="Laboratorio2AdminAviones.SI/Laboratorio2AdminAviones.SI.csproj" />
+  <Project Path="Laboratorio2AdminAviones.UI/Laboratorio2AdminAviones.UI.csproj" />
+</Solution>

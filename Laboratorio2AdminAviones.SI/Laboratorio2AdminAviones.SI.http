@@ -1,0 +1,6 @@
+@Laboratorio2AdminAviones.SI_HostAddress = http://localhost:5109
+
+GET {{Laboratorio2AdminAviones.SI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

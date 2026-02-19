@@ -1,0 +1,10 @@
+﻿@model Laboratorio2AdminAviones.Model.Avion
+
+<h2>Editar Avión</h2>
+
+<form asp-action="Edit">
+    <input type="hidden" asp-for="Id" />
+    <input asp-for="Nombre" />
+    <input asp-for="Modelo" />
+    <button type="submit">Actualizar</button>
+</form>

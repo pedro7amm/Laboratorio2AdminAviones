@@ -1,0 +1,18 @@
+﻿@model Laboratorio2AdminAviones.Model.Avion
+
+<h2>Crear Avión</h2>
+
+<form asp-action="Create" class="card p-4 shadow-sm">
+    <div class="mb-3">
+        <label class="form-label">Nombre</label>
+        <input asp-for="Nombre" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Modelo</label>
+        <input asp-for="Modelo" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-success">Guardar</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>

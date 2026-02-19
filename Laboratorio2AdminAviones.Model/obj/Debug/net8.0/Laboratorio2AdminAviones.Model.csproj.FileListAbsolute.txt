@@ -1,0 +1,11 @@
+C:\Users\CS\Desktop\UIA\CUATRI VIII\Topicos avanzados de programacion\lab2\Laboratorio2AdminAviones\Laboratorio2AdminAviones.Model\bin\Debug\net8.0\Laboratorio2AdminAviones.Model.deps.json
+C:\Users\CS\Desktop\UIA\CUATRI VIII\Topicos avanzados de programacion\lab2\Laboratorio2AdminAviones\Laboratorio2AdminAviones.Model\bin\Debug\net8.0\Laboratorio2AdminAviones.Model.dll
+C:\Users\CS\Desktop\UIA\CUATRI VIII\Topicos avanzados de programacion\lab2\Laboratorio2AdminAviones\Laboratorio2AdminAviones.Model\bin\Debug\net8.0\Laboratorio2AdminAviones.Model.pdb
+C:\Users\CS\Desktop\UIA\CUATRI VIII\Topicos avanzados de programacion\lab2\Laboratorio2AdminAviones\Laboratorio2AdminAviones.Model\obj\Debug\net8.0\Laboratorio2AdminAviones.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CS\Desktop\UIA\CUATRI VIII\Topicos avanzados de programacion\lab2\Laboratorio2AdminAviones\Laboratorio2AdminAviones.Model\obj\Debug\net8.0\Laboratorio2AdminAviones.Model.AssemblyInfoInputs.cache
+C:\Users\CS\Desktop\UIA\CUATRI VIII\Topicos avanzados de programacion\lab2\Laboratorio2AdminAviones\Laboratorio2AdminAviones.Model\obj\Debug\net8.0\Laboratorio2AdminAviones.Model.AssemblyInfo.cs
+C:\Users\CS\Desktop\UIA\CUATRI VIII\Topicos avanzados de programacion\lab2\Laboratorio2AdminAviones\Laboratorio2AdminAviones.Model\obj\Debug\net8.0\Laboratorio2AdminAviones.Model.csproj.CoreCompileInputs.cache
+C:\Users\CS\Desktop\UIA\CUATRI VIII\Topicos avanzados de programacion\lab2\Laboratorio2AdminAviones\Laboratorio2AdminAviones.Model\obj\Debug\net8.0\Laboratorio2AdminAviones.Model.dll
+C:\Users\CS\Desktop\UIA\CUATRI VIII\Topicos avanzados de programacion\lab2\Laboratorio2AdminAviones\Laboratorio2AdminAviones.Model\obj\Debug\net8.0\refint\Laboratorio2AdminAviones.Model.dll
+C:\Users\CS\Desktop\UIA\CUATRI VIII\Topicos avanzados de programacion\lab2\Laboratorio2AdminAviones\Laboratorio2AdminAviones.Model\obj\Debug\net8.0\Laboratorio2AdminAviones.Model.pdb
+C:\Users\CS\Desktop\UIA\CUATRI VIII\Topicos avanzados de programacion\lab2\Laboratorio2AdminAviones\Laboratorio2AdminAviones.Model\obj\Debug\net8.0\ref\Laboratorio2AdminAviones.Model.dll

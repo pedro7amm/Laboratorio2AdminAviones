@@ -1,0 +1,67 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Laboratorio2AdminAviones.UI
+build_property.RootNamespace = Laboratorio2AdminAviones.UI
+build_property.ProjectDir = C:\Users\CS\Desktop\UIA\CUATRI VIII\Topicos avanzados de programacion\lab2\Laboratorio2AdminAviones\Laboratorio2AdminAviones.UI\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\CS\Desktop\UIA\CUATRI VIII\Topicos avanzados de programacion\lab2\Laboratorio2AdminAviones\Laboratorio2AdminAviones.UI
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/CS/Desktop/UIA/CUATRI VIII/Topicos avanzados de programacion/lab2/Laboratorio2AdminAviones/Laboratorio2AdminAviones.UI/Views/GestionDeAvionesActivos/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR2VzdGlvbkRlQXZpb25lc0FjdGl2b3NcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/CS/Desktop/UIA/CUATRI VIII/Topicos avanzados de programacion/lab2/Laboratorio2AdminAviones/Laboratorio2AdminAviones.UI/Views/GestionDeAvionesInActivos/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR2VzdGlvbkRlQXZpb25lc0luQWN0aXZvc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/CS/Desktop/UIA/CUATRI VIII/Topicos avanzados de programacion/lab2/Laboratorio2AdminAviones/Laboratorio2AdminAviones.UI/Views/GestionDeAviones/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR2VzdGlvbkRlQXZpb25lc1xDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/CS/Desktop/UIA/CUATRI VIII/Topicos avanzados de programacion/lab2/Laboratorio2AdminAviones/Laboratorio2AdminAviones.UI/Views/GestionDeAviones/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR2VzdGlvbkRlQXZpb25lc1xEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/CS/Desktop/UIA/CUATRI VIII/Topicos avanzados de programacion/lab2/Laboratorio2AdminAviones/Laboratorio2AdminAviones.UI/Views/GestionDeAviones/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR2VzdGlvbkRlQXZpb25lc1xFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/CS/Desktop/UIA/CUATRI VIII/Topicos avanzados de programacion/lab2/Laboratorio2AdminAviones/Laboratorio2AdminAviones.UI/Views/GestionDeAviones/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR2VzdGlvbkRlQXZpb25lc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/CS/Desktop/UIA/CUATRI VIII/Topicos avanzados de programacion/lab2/Laboratorio2AdminAviones/Laboratorio2AdminAviones.UI/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/CS/Desktop/UIA/CUATRI VIII/Topicos avanzados de programacion/lab2/Laboratorio2AdminAviones/Laboratorio2AdminAviones.UI/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/CS/Desktop/UIA/CUATRI VIII/Topicos avanzados de programacion/lab2/Laboratorio2AdminAviones/Laboratorio2AdminAviones.UI/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/CS/Desktop/UIA/CUATRI VIII/Topicos avanzados de programacion/lab2/Laboratorio2AdminAviones/Laboratorio2AdminAviones.UI/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/CS/Desktop/UIA/CUATRI VIII/Topicos avanzados de programacion/lab2/Laboratorio2AdminAviones/Laboratorio2AdminAviones.UI/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-076urke7c4
